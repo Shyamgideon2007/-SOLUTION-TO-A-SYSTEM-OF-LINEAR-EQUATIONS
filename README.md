@@ -14,8 +14,19 @@ Using the np.linalg.solve(), we can find the solutions.
 ### Step 4: 
 End the program
 ## Program:
-
+```
+import os
+os.environ["OPENBLAS_NUM_THREADS"]="1"
+import numpy as np
+A=[[1,3],[2,5]]
+B=np.array([5,-3])
+C=np.linalg.solve(A,B)
+print(C)
+```
 ## Output:
+<img width="1494" height="1052" alt="Linear Equations Python Judge Screenshot (1)" src="https://github.com/user-attachments/assets/5c686c81-c0a9-4310-ad30-ee414b9d0ac4" />
+
+
 ## Result: 
 Thus the solutions for the linear equations are successfully solved using python program
 
